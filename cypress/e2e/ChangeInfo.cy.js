@@ -1,5 +1,5 @@
 describe('template spec', () => {
-  it.only('passes', () => {
+  it('passes', () => {
     cy.visit('https://automationteststore.com/')
   cy.login("luka1234", "12345678")
     cy.get('.side_account_list > :nth-child(3) > a').click()
