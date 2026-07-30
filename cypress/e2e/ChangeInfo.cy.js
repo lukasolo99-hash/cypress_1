@@ -12,7 +12,7 @@ describe('template spec', () => {
     cy.contains('Success: Your account has been successfully updated.').should('be.visible')
 
   })
- it('passes', () => {
+ it('changeInfo', () => {
     cy.visit('https://automationteststore.com/')
  cy.login("luka1234", "12345678")
  cy.get('.side_account_list > :nth-child(5) > a').click()
@@ -34,7 +34,7 @@ cy.contains('Your address has been successfully inserted').should('be.visible')
 
   })
 
-  it('passes', () => {
+  it('changepassword', () => {
   cy.visit('https://automationteststore.com/')
   cy.login("luka1234", "12345678")
 cy.contains('My Account').should('be.visible')
